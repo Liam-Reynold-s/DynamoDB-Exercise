@@ -97,3 +97,7 @@ for item in data_list:
             table_name:items_to_upload
         })                    
         items_to_upload = []
+
+
+
+# Don't forget to save money! - client.delete_table(TableName='Shows')  
